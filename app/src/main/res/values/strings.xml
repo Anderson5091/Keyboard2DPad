@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Keyboard2DPad</string>
+
+    <string name="accessibility_service_label">Keyboard2DPad Controller</string>
+    <string name="accessibility_service_description">Lets Keyboard2DPad observe keyboard keys and send global TV navigation actions when the controller is turned on. Enable it in Settings to allow Home/Back actions system-wide. Keyboard2DPad never reads screen content.</string>
+
+    <string name="status_off">CONTROLLER OFF</string>
+    <string name="status_on">CONTROLLER ACTIVE</string>
+    <string name="keyboard_detected">● Detected</string>
+    <string name="btn_enable">ENABLE CONTROLLER</string>
+    <string name="btn_disable">DISABLE</string>
+    <string name="btn_test_key">TEST KEYBOARD</string>
+    <string name="btn_settings">SETTINGS</string>
+    <string name="btn_emergency_stop">EMERGENCY STOP</string>
+    <string name="btn_self_test">SELF TEST (simulate keys)</string>
+
+    <string name="tester_title">KEYBOARD2DPAD KEY TESTER</string>
+    <string name="tester_status">Keyboard status:</string>
+    <string name="tester_last">Last key:</string>
+    <string name="tester_log_title">Key event log:</string>
+    <string name="tester_clear">CLEAR LOG</string>
+    <string name="tester_pause">PAUSE</string>
+    <string name="tester_resume">RESUME</string>
+
+    <string name="settings_title">SETTINGS / KEY REMAP</string>
+    <string name="pref_keymap_title">Key remapping</string>
+    <string name="pref_toggle_hint">Hint: the Toggle key flips the controller ON/OFF from the keyboard.</string>
+</resources>

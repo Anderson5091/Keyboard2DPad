@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="K2dButton" parent="@android:style/Widget.Material.Button">
+        <item name="android:minHeight">84dp</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/k2d_text</item>
+        <item name="android:background">@drawable/btn_primary</item>
+        <item name="android:paddingStart">28dp</item>
+        <item name="android:paddingEnd">28dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="K2dButton.Primary">
+        <item name="android:background">@drawable/btn_primary</item>
+    </style>
+
+    <style name="K2dButton.Danger">
+        <item name="android:background">@drawable/btn_danger</item>
+    </style>
+
+</resources>

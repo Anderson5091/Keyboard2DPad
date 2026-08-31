@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/k2d_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="48dp">
+
+        <TextView
+            android:id="@+id/title"
+            style="@style/Text.K2dHuge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name" />
+
+        <TextView
+            android:id="@+id/statusBadge"
+            style="@style/Text.K2dTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/status_badge_off"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:text="@string/status_off" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/tvKeyStatus"
+                style="@style/Text.K2dBody"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Keyboard: ● Detected" />
+
+            <TextView
+                android:id="@+id/tvOutputStatus"
+                style="@style/Text.K2dBody"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Output: ○ Standby" />
+
+            <TextView
+                android:id="@+id/tvAccessibilityStatus"
+                style="@style/Text.K2dBody"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="@color/k2d_warn"
+                android:text="Accessibility service: disabled" />
+
+            <TextView
+                android:id="@+id/tvDefaultMap"
+                style="@style/Text.K2dLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Arrows=D-Pad  Enter=Select  Esc=Home  Bksp=Back  Tab=Menu  (F12 toggle)" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnEnable"
+            style="@style/K2dButton.Primary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="@string/btn_enable" />
+
+        <Button
+            android:id="@+id/btnTest"
+            style="@style/K2dButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/btn_test_key" />
+
+        <Button
+            android:id="@+id/btnSelfTest"
+            style="@style/K2dButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/btn_self_test" />
+
+        <Button
+            android:id="@+id/btnSettings"
+            style="@style/K2dButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/btn_settings" />
+
+        <Button
+            android:id="@+id/btnEmergency"
+            style="@style/K2dButton.Danger"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="@string/btn_emergency_stop" />
+
+    </LinearLayout>
+</ScrollView>

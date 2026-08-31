@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="k2d_background">#0D0F14</color>
+    <color name="k2d_surface">#161A22</color>
+    <color name="k2d_primary">#FFB020</color>
+    <color name="k2d_primary_dark">#B87A0A</color>
+    <color name="k2d_accent">#00D4A2</color>
+    <color name="k2d_danger">#E5484D</color>
+    <color name="k2d_warn">#F5B23E</color>
+    <color name="k2d_text">#F0F3F8</color>
+    <color name="k2d_text_dim">#9AA3B2</color>
+    <color name="k2d_ok">#3ECF6B</color>
+    <color name="k2d_off">#5A6472</color>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.Key2DPad" parent="@android:style/Theme.Material.NoActionBar" tools:targetApi="24">
+        <item name="android:windowBackground">@color/k2d_background</item>
+        <item name="android:colorBackground">@color/k2d_background</item>
+        <item name="android:statusBarColor">@color/k2d_background</item>
+        <item name="android:navigationBarColor">@color/k2d_background</item>
+        <item name="android:colorPrimary">@color/k2d_primary</item>
+        <item name="android:colorPrimaryDark">@color/k2d_primary_dark</item>
+        <item name="android:colorAccent">@color/k2d_accent</item>
+        <item name="android:textColorPrimary">@color/k2d_text</item>
+        <item name="android:textColorSecondary">@color/k2d_text_dim</item>
+        <item name="android:fontFamily">sans-serif-condensed</item>
+    </style>
+
+    <style name="Text.K2dHuge" parent="@android:style/TextAppearance.Material">
+        <item name="android:textSize">44sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/k2d_text</item>
+    </style>
+    <style name="Text.K2dTitle" parent="@android:style/TextAppearance.Material">
+        <item name="android:textSize">30sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/k2d_text</item>
+    </style>
+    <style name="Text.K2dBody" parent="@android:style/TextAppearance.Material">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/k2d_text</item>
+    </style>
+    <style name="Text.K2dLabel" parent="@android:style/TextAppearance.Material">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/k2d_text_dim</item>
+    </style>
+    <style name="Text.K2dMono" parent="@android:style/TextAppearance.Material">
+        <item name="android:textSize">18sp</item>
+        <item name="android:typeface">monospace</item>
+        <item name="android:textColor">@color/k2d_text</item>
+    </style>
+
+</resources>

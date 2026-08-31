@@ -1,0 +1,48 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.keyboard2dpad'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.keyboard2dpad"
+        // Target Fire OS 6.7.1 = Android API 25 (Android 7.1).
+        minSdk 24
+        targetSdk 25
+        versionCode 1
+        versionName "0.1.0"
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    lint {
+        // Skip the release "vital lint" gate (needs uncached lint jars + is optional).
+        checkReleaseBuilds = false
+        abortOnError = false
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    packagingOptions {
+        resources {
+            excludes += ['META-INF/DEPENDENCIES', 'META-INF/LICENSE*', 'META-INF/NOTICE*']
+        }
+    }
+}
+
+// No external runtime dependencies: the app uses platform (android.*) APIs only.
+dependencies {
+}
